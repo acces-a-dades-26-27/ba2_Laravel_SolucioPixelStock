@@ -1,0 +1,39 @@
+# Dependències
+/vendor
+/node_modules
+
+# Configuració local i secrets
+.env
+.env.backup
+.env.production
+auth.json
+
+# Build del front
+/public/build
+/public/hot
+/public/storage
+
+# Storage i cache
+/storage/*.key
+/storage/pail
+/.phpunit.cache
+.phpunit.result.cache
+
+# Logs
+npm-debug.log
+yarn-error.log
+
+# IDE
+/.idea
+/.vscode
+/.fleet
+/.zed
+.phpactor.json
+
+# Sistema operatiu
+.DS_Store
+Thumbs.db
+
+# Homestead
+Homestead.json
+Homestead.yaml
