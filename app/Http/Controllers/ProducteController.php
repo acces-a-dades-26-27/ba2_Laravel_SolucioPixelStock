@@ -18,7 +18,7 @@ class ProducteController extends Controller
 
     public function perPlataforma(Plataforma $plataforma)
     {
-        $productes = Producte::where('plataforma', $plataforma)->orderBy('nom')->get();
+        $productes = Producte::with('categoria')->where('plataforma', $plataforma)->orderBy('nom')->get();
         $plataformes = Plataforma::cases();
 
         return view('productes.index', compact('productes', 'plataformes', 'plataforma'));
