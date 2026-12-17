@@ -5,8 +5,7 @@
 @section('content')
     <div class="d-flex justify-content-between align-items-center mb-3">
         <h1 class="h3">Productes</h1>
-        {{-- Botó opcional per crear-ne un de nou --}}
-        {{-- <a href="{{ route('elements.create') }}" class="btn btn-success">Nou</a> --}}
+        <a href="{{ route('productes.create') }}" class="btn btn-success">Nou producte</a>
     </div>
     <p>
         <a href="{{ route('productes.index') }}">Totes</a>
